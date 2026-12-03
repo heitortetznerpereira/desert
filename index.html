@@ -1,13 +1,28 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>desert</title>
-  </head>
-  <body>
-    <div id="app"></div>
-    <script type="module" src="/src/main.ts"></script>
-  </body>
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Desert</title>
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+
+<body>
+  <div id="game-container" class="game-container">
+    <canvas id="canvas">
+    </canvas>
+    <div id="ui-layer" class="ui-layer">
+      <header id="ui-header">
+        <div id="ui-basic-info">
+          <span id="ui-food-info">Comida : 100</span>
+          <span id="ui-water-info">Água : 100</span>
+          <span id="ui-gas-info">Gasolina : 100</span>
+        </div>
+      </header>
+    </div>
+  </div>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+
 </html>

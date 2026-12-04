@@ -8,15 +8,10 @@ export class Sprite {
   path: string;
   image: HTMLImageElement;
   updatable: Updatable;
-  zIndex: number;
-  private static globalZIndex = Number.MIN_SAFE_INTEGER;
   constructor(ctx: CanvasRenderingContext2D, path = '', posX = 0 , posY = 0, mouse_detector: MouseDetector) {
     this.posX = posX;
     this.posY = posY;
     this.mouse_detector = mouse_detector;
-
-    this.zIndex = Sprite.globalZIndex;
-    Sprite.globalZIndex += 1;
 
     this.image = new Image();
     this.path = path;

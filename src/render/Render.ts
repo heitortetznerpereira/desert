@@ -1,5 +1,6 @@
 import { RENDER_HEIGHT, RENDER_WIDTH } from "../settings";
 import { Updatable } from "../Updatable";
+import { MouseDetector } from "./MouseDetector";
 
 export class Render {
   canvas: HTMLCanvasElement;
@@ -12,6 +13,7 @@ export class Render {
   }
 
   loop = () => {
+    MouseDetector.updateMouseDetectors();
     this.ctx.clearRect(0, 0, RENDER_WIDTH, RENDER_HEIGHT);
     Updatable.getUpdatables().forEach((updatable) => {
       updatable.update();

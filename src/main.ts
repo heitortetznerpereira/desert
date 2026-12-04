@@ -39,6 +39,6 @@ const enemy = new Sprite(
   100,
   100,
   new MouseDetector(canvas, 100, 100, 64, 64, () => {
-    console.log("ENEMY CLICKED!");
-  }),
+    console.log("ENEMY CLICKED!")
+  }, 1)
 );

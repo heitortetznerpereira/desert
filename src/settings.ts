@@ -1,5 +1,5 @@
-const RENDER_WIDTH = 320;
-const RENDER_HEIGHT = 180;
+export const RENDER_WIDTH = 320;
+export const RENDER_HEIGHT = 180;
 const MAX_SCALE = 4;
 
 

@@ -1,3 +1,5 @@
+
+
 html,
 body {
     margin: 0;
@@ -34,9 +36,10 @@ body,
     pointer-events: none;
     display: flex;
     flex-direction: row;
+    font-family: 'Pixelify Sans';
     font-size: xx-large;
     color: white;
-    -webkit-text-stroke: 1px black;
+    -webkit-text-stroke: 1px dimgray;
 }
 
 #ui-header {
